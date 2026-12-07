@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LKP 3A - JavaScript DOM</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; background-color: #f4f4f9; }
+        .container { background: white; padding: 20px; border-radius: 8px; max-width: 400px; margin: auto; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        input, button { padding: 10px; margin: 5px 0; width: 100%; box-sizing: border-box; }
+        button { background-color: #0066cc; color: white; border: none; cursor: pointer; font-weight: bold; }
+        button:hover { background-color: #004d99; }
+        #hasil { margin-top: 15px; font-size: 18px; font-weight: bold; color: #333; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Kalkulator Sederhana</h2>
+        <p>Masukkan dua angka untuk dijumlahkan:</p>
+        
+        <input type="number" id="angka1" placeholder="Angka Pertama">
+        <input type="number" id="angka2" placeholder="Angka Kedua">
+        
+        <button id="btnJumlah">Jumlahkan</button>
+        
+        <div id="hasil"></div>
+    </div>
+
+    <!-- Panggil file JavaScript di sini -->
+    <script src="script.js"></script>
+</body>
+</html>
